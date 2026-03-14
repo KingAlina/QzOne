@@ -2,9 +2,9 @@
 
 
 ## Teammitglieder
-- Alina Abbas Naqvi
+- Alina
 
-- Via Felice Olarte
+- Via Felice
 
 
 ## Überblick
